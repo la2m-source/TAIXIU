@@ -127,8 +127,8 @@ Free to use and modify.
 ## Vietnamese Terms
 
 - **Tai Xiu (Tỷ Xỉu)**: The game name
-- **Gà (Small)**: Total 4-10
-- **Heo (Big)**: Total 11-17
+- **Xỉu (Small)**: Total 4-10
+- **Tài (Big)**: Total 11-17
 - **Ba số giống nhau (Triple)**: Three matching dice
 - **Cược (Bet)**: Wager amount
 
