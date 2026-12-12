@@ -7,8 +7,8 @@ A standalone Vietnamese dice game (Tai Xiu/Sic Bo) built with React, TypeScript,
 - 🎲 **Three dice rolling** with realistic animation
 - 💰 **Balance system** starting at 1,000
 - 🎯 **Multiple betting options:**
-  - Gà (Small): Total 4-10 (not triples)
-  - Heo (Big): Total 11-17 (not triples)
+  - Xỉu (Small): Total 4-10 (not triples)
+  - Tài (Big): Total 11-17 (not triples)
   - Triple: Three dice showing same number (30:1)
   - Specific number: Bet on a single total (3-18, 6:1)
 - 💳 **Deposit system** with wallet balance
